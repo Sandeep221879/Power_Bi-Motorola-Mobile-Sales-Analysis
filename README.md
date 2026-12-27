@@ -4,7 +4,7 @@
 
 This project analyses Motorola mobile sales data using Power BI. It presents sales performance through an interactive dashboard and a second report page focused on business insights.
 
-The report is designed to help users explore sales by year, month, brand and mobile model, and review revenue trends, product performance and other sales metrics.
+The report allows users to explore sales by year, month, brand and mobile model, and review revenue trends, product performance and other sales metrics.
 
 ## Project Objectives
 
@@ -27,13 +27,13 @@ The report is designed to help users explore sales by year, month, brand and mob
 
 The first page provides an interactive overview of mobile sales performance, including key performance indicators and sales breakdowns.
 
-![Sales Dashboard](Screenshots/Sales_Dashboard.png)
+![Sales Dashboard](Screenshot_Sales%20Dashboard.png)
 
 ### 2. Business Insights and Performance
 
 The second page presents KPI summaries and business observations. Slicers allow the report to be explored by year, month, brand and mobile model.
 
-![Business Insights and Performance](Screenshots/Business_Insights.png)
+![Business Insights and Performance](Screenshot_Business%20Insights.png)
 
 ## Key Business Insights
 
@@ -49,55 +49,38 @@ These findings describe patterns in the available dataset. They do not establish
 
 The report uses a sales fact table and a custom date table to support time-based analysis.
 
-![Data Model](Screenshots/Data_Model.png)
+![Data Model](Screenshot_Data%20Model.png)
+
+### Custom Date Table
+
+![Custom Date Table](Screenshot_Custom%20Date%20Table.png)
 
 ## DAX Documentation
 
 The project includes the DAX calculated columns and measures used in the report:
 
-- `Documentation/DAX_Measures.md`
+- [`DAX_Measures.md`](DAX_Measures.md)
 
 The documentation covers 4 calculated columns and 7 measures.
 
-## Repository Structure
-
-```text
-Motorola-Mobile-Sales-Analysis/
-│
-├── Dashboard/
-│   └── BI DASHBOARD.pbix
-│
-├── Dataset/
-│   └── Day - 30 - Mobile Sales Data.xlsx
-│
-├── Screenshots/
-│   ├── Sales_Dashboard.png
-│   ├── Business_Insights.png
-│   ├── Data_Model.png
-│   └── Custom_Date_Table.png
-│
-├── Documentation/
-│   └── DAX_Measures.md
-│
-└── README.md
-```
-
-## How to Use
-
-1. Download the `.pbix` file from the `Dashboard` folder.
-2. Open it using Power BI Desktop.
-3. If Power BI requests the source file, point the data source to the Excel file in the `Dataset` folder.
-4. Refresh the data if required.
-5. Use the report slicers to explore the data by year, month, brand and mobile model.
-
-## Project Files
+## Repository Contents
 
 | File | Description |
 |---|---|
 | `BI DASHBOARD.pbix` | Power BI report |
-| `Day - 30 - Mobile Sales Data.xlsx` | Source sales dataset |
 | `DAX_Measures.md` | DAX calculated columns and measures |
-| `Screenshots/` | Dashboard and model screenshots |
+| `Screenshot_Sales Dashboard.png` | Sales Dashboard screenshot |
+| `Screenshot_Business Insights.png` | Business Insights screenshot |
+| `Screenshot_Data Model.png` | Data model screenshot |
+| `Screenshot_Custom Date Table.png` | Custom date table screenshot |
+
+## How to Use
+
+1. Download `BI DASHBOARD.pbix` from this repository.
+2. Open it using Power BI Desktop.
+3. If Power BI requests the source file, locate the original Excel dataset on your computer and update the data source path.
+4. Refresh the data if required.
+5. Use the report slicers to explore the data by year, month, brand and mobile model.
 
 ---
 
